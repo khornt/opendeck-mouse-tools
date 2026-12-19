@@ -1,0 +1,68 @@
+{
+  "Name": "Mouse Tools",
+  "Version": "1.1.0.0",
+  "Author": "lekestue",
+  "Description": "Hold/release the right mouse button, and a mouse wiggler to keep you active",
+  "Category": "Mouse",
+  "CategoryIcon": "imgs/icon",
+  "Icon": "imgs/icon",
+  "CodePath": "bin/plugin.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.4"
+  },
+  "OS": [
+    {
+      "Platform": "linux",
+      "MinimumVersion": "1"
+    }
+  ],
+  "Nodejs": {
+    "Version": "20"
+  },
+  "UUID": "me.lekestue.rightmouse",
+  "Actions": [
+    {
+      "Name": "Toggle Right Mouse",
+      "UUID": "me.lekestue.rightmouse.toggle",
+      "Icon": "imgs/icon",
+      "Tooltip": "Hold / release the right mouse button",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/released",
+          "Name": "Released"
+        },
+        {
+          "Image": "imgs/held",
+          "Name": "Held"
+        }
+      ]
+    },
+    {
+      "Name": "Mouse Wiggler",
+      "UUID": "me.lekestue.rightmouse.wiggle",
+      "Icon": "imgs/wiggle-icon",
+      "Tooltip": "Nudge the mouse every 30 seconds so you stay active",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/wiggle-off",
+          "Name": "Off"
+        },
+        {
+          "Image": "imgs/wiggle-on",
+          "Name": "Wiggling"
+        }
+      ]
+    }
+  ]
+}
