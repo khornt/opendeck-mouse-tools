@@ -1,8 +1,8 @@
 {
   "Name": "Mouse Tools",
-  "Version": "1.1.0.0",
+  "Version": "1.2.0.0",
   "Author": "lekestue",
-  "Description": "Hold/release the right mouse button, and a mouse wiggler to keep you active",
+  "Description": "Hold/release the right mouse button, a mouse wiggler, and a space presser",
   "Category": "Mouse",
   "CategoryIcon": "imgs/icon",
   "Icon": "imgs/icon",
@@ -61,6 +61,27 @@
         {
           "Image": "imgs/wiggle-on",
           "Name": "Wiggling"
+        }
+      ]
+    },
+    {
+      "Name": "Space Presser",
+      "UUID": "me.lekestue.rightmouse.space",
+      "Icon": "imgs/space-icon",
+      "Tooltip": "Tap the space bar every 3 seconds",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/space-off",
+          "Name": "Off"
+        },
+        {
+          "Image": "imgs/space-on",
+          "Name": "Pressing"
         }
       ]
     }
